@@ -1,0 +1,14 @@
+services:
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    environment:
+      ACCEPT_EULA: "Y"
+      MSSQL_PID: Developer
+      MSSQL_SA_PASSWORD: ${MSSQL_SA_PASSWORD:?Set a password for this local SQL Server instance}
+    ports:
+      - "127.0.0.1:1433:1433"
+    volumes:
+      - clinicbooking-sql-data:/var/opt/mssql
+
+volumes:
+  clinicbooking-sql-data:

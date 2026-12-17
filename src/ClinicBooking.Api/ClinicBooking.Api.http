@@ -1,0 +1,63 @@
+@host = http://localhost:5080
+@token = paste-the-accessToken-from-the-login-response
+
+### Health
+GET {{host}}/health
+
+### Clinics
+GET {{host}}/api/clinics
+
+### Doctors (optionally filter by specialty or clinic)
+GET {{host}}/api/doctors
+GET {{host}}/api/doctors?specialty=cardio&clinicId=1
+
+### One doctor with their weekly hours
+GET {{host}}/api/doctors/1
+
+### Free slots for a doctor on a day (pick a day they work)
+GET {{host}}/api/doctors/1/slots?date=2027-01-14
+
+### Sign in as the seeded patient
+POST {{host}}/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "patient@clinic.demo",
+  "password": "Patient@12345"
+}
+
+### Register a new patient
+POST {{host}}/api/auth/register
+Content-Type: application/json
+
+{
+  "fullName": "Salma Youssef",
+  "email": "salma@example.com",
+  "password": "Salma@12345",
+  "phone": "+1 202 555 0114",
+  "dateOfBirth": "1998-06-21"
+}
+
+### Book a slot (patient: no patientId needed)
+POST {{host}}/api/appointments
+Content-Type: application/json
+Authorization: Bearer {{token}}
+
+{
+  "doctorId": 1,
+  "startsAt": "2027-01-14T11:00:00Z",
+  "notes": "First visit"
+}
+
+### My appointments
+GET {{host}}/api/appointments
+Authorization: Bearer {{token}}
+
+### Cancel (frees the slot again)
+PATCH {{host}}/api/appointments/1/cancel
+Content-Type: application/json
+Authorization: Bearer {{token}}
+
+{
+  "reason": "Rescheduling"
+}
