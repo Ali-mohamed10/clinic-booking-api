@@ -1,0 +1,35 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{E53C1DF6-B725-49B2-BE6F-FF428ADED5C4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClinicBooking.Api", "src\ClinicBooking.Api\ClinicBooking.Api.csproj", "{2B6234C0-02BC-4BD5-BA73-16D405F6A195}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{EEFC4CC0-29AE-41DC-92DE-FCCF90918882}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClinicBooking.Tests", "tests\ClinicBooking.Tests\ClinicBooking.Tests.csproj", "{24D6D6DE-AC5D-498C-802B-131811480BAF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2B6234C0-02BC-4BD5-BA73-16D405F6A195}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2B6234C0-02BC-4BD5-BA73-16D405F6A195}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2B6234C0-02BC-4BD5-BA73-16D405F6A195}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2B6234C0-02BC-4BD5-BA73-16D405F6A195}.Release|Any CPU.Build.0 = Release|Any CPU
+		{24D6D6DE-AC5D-498C-802B-131811480BAF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{24D6D6DE-AC5D-498C-802B-131811480BAF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{24D6D6DE-AC5D-498C-802B-131811480BAF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{24D6D6DE-AC5D-498C-802B-131811480BAF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{2B6234C0-02BC-4BD5-BA73-16D405F6A195} = {E53C1DF6-B725-49B2-BE6F-FF428ADED5C4}
+		{24D6D6DE-AC5D-498C-802B-131811480BAF} = {EEFC4CC0-29AE-41DC-92DE-FCCF90918882}
+	EndGlobalSection
+EndGlobal
